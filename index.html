@@ -3,91 +3,147 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>my cooking website</title>
-    <style>
-        body {
-            background-color: rgb(10, 10, 10);
-            color: rgb(241, 238, 238);
-            font-family: Arial, sans-serif;
-        }
-        h1{background-color: whitesmoke;
-        color: rgb(34, 34, 34);}
-        img{
-            width: 250px;
-            height: 250px;
-               }
-               h2{background-color: black;
-                color: goldenrod;
-               }
-               h3{background-color: rgb(10, 10, 10);
-                color: goldenrod;
-               }
-               h4{background-color: rgb(10, 10, 10);
-                color: goldenrod;
-               }
-               h5{background-color: rgb(10, 10, 10);
-                color: goldenrod;
-               }
+    <title>Home | Tracy's Cooking Website</title>
+    <link rel="stylesheet" href="styles.css">
+
+
+
+
+            
+               
+                
+
+
                
          
          
 
 
-    </style>
 </head>
 <body>
-    <h1>Tracy's cooking website</h1>
-    <p>Welcome to my cooking website! Here, you'll find delicious recipes and cooking tips to help you create amazing meals.<br>
-    Also remember to have fun in the kitchen!</p>
-
-    <h2>Simple Pancake Recipe</h2>
-    <img src="iira116-pancakes-4787102_1920.jpg" alt="pancake">
     
-    <h3>Ingredients</h3>
-    <ul>
-        <li>1 cup of flour</li>
-        <li>1 teaspoon of salt</li>
-        <li>2 eggs</li>
- </ul>
-    <h3>instructions</h3>
-    <ol>
-        <li>Mix the flour and salt together in a bowl.</li>
-        <li>add the 2 eggs and mix well</li>
-        <li>Heat a  pan over medium heat and pour some little oil </li>
-        <li>Cook until bubbles form on the surface, then flip and cook until golden brown on both sides.</li>
-        <li>Serve hot with your favorite toppings, such as syrup, fruit, or whipped cream.</li>
-    </ol>
+    <header class="site-header">
+        <div class="topbar">
+            <div class="site-title">
+                <h1>Tracy's Cooking Website</h1>
+                <p>Simple meals, joyful kitchens, and easy recipe ideas</p>
+            </div>
+            <nav class="navbar" aria-label="Primary navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="Recipe.html">Recipe</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-    <h4 style="font-size: large;">Homemade matoke/plantains</h4>
-    <p>Matoke is a traditional dish from Uganda made with green bananas. Here's a simple recipe to make homemade matoke:</p>
-    <h5 style="font-size: large;">Ingredients</h5>
-    <ul>
-        <li>8 green bananas</li>
-        <li>1 onion</li>
-        <li>2 tomatoes</li>
-        <li>1 tablespoon of dania</li>
-        <li>1 tablespoon of oil</li>
-        <li>Salt to taste</li>
-        <li>water</li>
-         </ul>
-         <h5 style="font-size: large;">Instructions</h5>
-            <ol>
-                <li>Peel the green bananas and cut them into chunks.</li>
-                <li>In a sufuria, heat the oil and sauté the chopped onion and tomatoes until they are soft.</li>
-                <li>Add the banana chunks to the sufuria and stir well to coat them with the onion and tomato mixture.</li>
-                <li>Add enough water to cover the bananas, season with salt, and bring to a boil.</li>
-                <li>Reduce the heat and let it simmer for about 30-40 minutes through.</li>
-                <li>sprinkle some dania</li>
-                <li>Once the bananas are tender and cooked through, remove from heat and serve hot.</li>
-            </ol>
-            <a href="https://www.youtube.com/watch?v=KYaqSULFlLA">click here to watch the video</a>
+    <main>
+        <section class="hero">
+            <div>
+                <p class="badge">Kitchen inspiration</p>
+                <h2>Hello!</h2>
+                <p>Welcome to Tracy’s cooking corner, where easy recipes, family favorites, and fun food moments come together and enjoy the joy of cooking at home.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="Recipe.html">Browse recipes</a>
+                    <a class="btn btn-secondary" href="contact.html">Ask for help</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="roast chicken.jpg" alt="A delicious roast chicken dish on the table">
+            </div>
+        </section>
 
+        <section class="section">
+            <div class="section-header">
+                <h2>Featured recipes</h2>
+                <p>Try these easy favorites that are perfect for home cooking and quick sharing.</p>
+            </div>
 
+            <div class="recipe-grid">
+                <article class="recipe-card">
+                    <h3>Simple Pancake Recipe</h3>
+                    <div class="recipe-meta">
+                        <span class="badge">Breakfast</span>
+                        <span class="badge">Easy</span>
+                    </div>
+                    <p>Soft pancakes with simple ingredients and a fun, easy cooking method.</p>
+                    <button class="btn btn-secondary recipe-toggle" type="button">View recipe</button>
+                    <div class="collapse-content">
+                        <h4>Ingredients</h4>
+                        <ul>
+                            <li>1 cup flour</li>
+                            <li>1 teaspoon salt</li>
+                            <li>2 eggs</li>
+                        </ul>
+                        <h4>Instructions</h4>
+                        <ol>
+                            <li>Mix the flour and salt in a bowl.</li>
+                            <li>Add the eggs and stir until smooth.</li>
+                            <li>Cook on a hot pan until bubbles appear, then flip.</li>
+                            <li>Serve warm with syrup, fruit, or whipped cream.</li>
+                        </ol>
+                    </div>
+                </article>
 
+                <article class="recipe-card">
+                    <h3>Homemade Matoke</h3>
+                    <div class="recipe-meta">
+                        <span class="badge">Traditional</span>
+                        <span class="badge">Comfort food</span>
+                    </div>
+                    <p>A hearty African-inspired dish made with green bananas, onion, tomato, and seasoning.</p>
+                    <button class="btn btn-secondary recipe-toggle" type="button">View recipe</button>
+                    <div class="collapse-content">
+                        <h4>Ingredients</h4>
+                        <ul>
+                            <li>8 green bananas</li>
+                            <li>1 onion</li>
+                            <li>2 tomatoes</li>
+                            <li>1 tablespoon dania</li>
+                            <li>1 tablespoon oil</li>
+                            <li>Salt and water</li>
+                        </ul>
+                        <h4>Instructions</h4>
+                        <ol>
+                            <li>Peel and chop the bananas into chunks.</li>
+                            <li>Sauté onion and tomato in oil until soft.</li>
+                            <li>Add bananas, season, and cover with water.</li>
+                            <li>Cook until tender, then finish with dania.</li>
+                        </ol>
+                    </div>
+                </article>
+            </div>
+        </section>
 
+        <section class="section">
+            <div class="section-header">
+                <h2>Why this site works</h2>
+                <p>Every page is designed to feel like a real recipe website with clear browsing, easy recipe access, and a place to connect.</p>
+            </div>
+            <div class="recipe-grid">
+                <div class="contact-item">
+                    <strong>Home bar</strong>
+                    <p>The landing page invites visitors with recipe inspiration and quick access to featured dishes.</p>
+                </div>
+                <div class="contact-item">
+                    <strong>Recipe section</strong>
+                    <p>Recipes are grouped with ingredients and step-by-step instructions so browsing feels practical.</p>
+                </div>
+                <div class="contact-item">
+                    <strong>Contact area</strong>
+                    <p>Visitors can send feedback or recipe requests through a simple contact form.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    
             <blockquote>
                 <p>"life is short-eat the delicious food first!"</p>
                 <cite style="font-family: italic;">- Tracy, the chef</cite>
             </blockquote>
+
+    <script src="script.js"></script>
 </body>
 </html>
